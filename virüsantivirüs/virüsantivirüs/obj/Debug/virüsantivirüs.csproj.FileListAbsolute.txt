@@ -1,0 +1,10 @@
+C:\Users\Baran Arda\source\repos\virüsantivirüs\virüsantivirüs\bin\Debug\virüsantivirüs.exe.config
+C:\Users\Baran Arda\source\repos\virüsantivirüs\virüsantivirüs\bin\Debug\virüsantivirüs.exe
+C:\Users\Baran Arda\source\repos\virüsantivirüs\virüsantivirüs\bin\Debug\virüsantivirüs.pdb
+C:\Users\Baran Arda\source\repos\virüsantivirüs\virüsantivirüs\obj\Debug\virüsantivirüs.csprojAssemblyReference.cache
+C:\Users\Baran Arda\source\repos\virüsantivirüs\virüsantivirüs\obj\Debug\virüsantivirüs.Form1.resources
+C:\Users\Baran Arda\source\repos\virüsantivirüs\virüsantivirüs\obj\Debug\virüsantivirüs.Properties.Resources.resources
+C:\Users\Baran Arda\source\repos\virüsantivirüs\virüsantivirüs\obj\Debug\virüsantivirüs.csproj.GenerateResource.cache
+C:\Users\Baran Arda\source\repos\virüsantivirüs\virüsantivirüs\obj\Debug\virüsantivirüs.csproj.CoreCompileInputs.cache
+C:\Users\Baran Arda\source\repos\virüsantivirüs\virüsantivirüs\obj\Debug\virüsantivirüs.exe
+C:\Users\Baran Arda\source\repos\virüsantivirüs\virüsantivirüs\obj\Debug\virüsantivirüs.pdb
